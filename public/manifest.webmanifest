@@ -1,0 +1,9 @@
+{
+  "name": "Sanquim ERP — Gestão Acadêmica",
+  "short_name": "Sanquim ERP",
+  "start_url": "/#/painel",
+  "display": "standalone",
+  "background_color": "#FAFAF8",
+  "theme_color": "#FFC544",
+  "icons": [{ "src": "/img/favicon.png", "sizes": "192x192", "type": "image/png" }]
+}
